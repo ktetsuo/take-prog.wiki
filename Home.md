@@ -8,4 +8,4 @@
 * https://docs.google.com/document/d/1XxIaFuNUfZL3xowV86OtkXnTHkLclU4hAdsTYYqv3F8/edit
 
 ## 第3回 2017/01/**
-*
+* https://docs.google.com/document/d/1jiTBSrPZB59_xbVGl4TdzUD4N9r8s_ksLZM0XfI6t0M/edit
